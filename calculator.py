@@ -2,6 +2,8 @@ from tkinter import *
 from tkinter import messagebox
 from functools import partial
 
+import utils.transport
+import utils.session
 root = Tk()
 root.title("Calculator")
 root.geometry("220x260")
